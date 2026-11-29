@@ -97,17 +97,17 @@
     "url": "https://emqx-prod-nlb-ext.trainy.app/mqtt",
     "icon": "https://icons.duckduckgo.com/ip3/emqx-prod-nlb-ext.trainy.app.ico",
     "slug": "vehicle-status-mqtt-server-trains-in-germany-and-city-transport-in-hamburg-and-munich",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1275,
-    "timeDay": 959,
-    "timeWeek": 1253,
-    "timeMonth": 1322,
-    "timeYear": 1275,
+    "time": 1277,
+    "timeDay": 1252,
+    "timeWeek": 1289,
+    "timeMonth": 1328,
+    "timeYear": 1277,
     "dailyMinutesDown": {}
   }
 ]
